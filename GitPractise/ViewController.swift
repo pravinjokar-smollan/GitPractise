@@ -20,6 +20,7 @@ class ViewController: UIViewController {
         arrGitCommands.append("Git started")
         arrGitCommands.append("Git second commit")
         arrGitCommands.append("Git third commit")
+        arrGitCommands.append("Git commit : 1)git branch -a 2)git restore .3) git checkout main 4)")
     }
     @IBAction func btnClick(_ sender: Any) {
         lblText.text = arrGitCommands.joined(separator: "\n")
